@@ -17,7 +17,7 @@ O BM25 teve o melhor desempenho. Em média, 8 dos 10 primeiros jogos retornados 
 ## Como rodar
 
 1. Coloque a pasta `Indie` do SteamBR no Google Drive. No nosso caso ela ficou em `MyDrive/dados/Indie`.
-2. Abra `buscador_steam_indie.ipynb` no Colab e ajuste `PASTA_CORPUS` e `PASTA_SAIDA` na seção 0, se necessário.
+2. Abra `buscador_steam_indie_executado.ipynb` no Colab e ajuste `PASTA_CORPUS` e `PASTA_SAIDA` na seção 0, se necessário. O notebook já está executado: as saídas de cada célula ficam gravadas nele.
 3. Execute as células na ordem.
 
 O índice (`indice.pkl`), o pool de julgamento, os julgamentos e os resultados são salvos em `PASTA_SAIDA`. Se o pré-processamento for alterado, é preciso apagar o `indice.pkl` para que o índice seja reconstruído.
