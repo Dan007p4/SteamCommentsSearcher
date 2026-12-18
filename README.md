@@ -1,3 +1,5 @@
+# LINKS PARA APRESENTAÇÂO: https://drive.google.com/file/d/1yr1vp-k62dVpbql9MiqmS9iFdbcvWihm/view?usp=sharing / https://drive.google.com/file/d/1pt3YxrhCKFXK0mV6yqUV1oONBhf8Auy7/view?usp=sharing
+
 # Buscador de jogos indie a partir das reviews dos jogadores
 
 Projeto 1 da disciplina de Recuperação de Informação. Construímos um buscador sobre reviews da Steam em português. Ele tem um pipeline de pré-processamento voltado para texto informal, um índice invertido implementado à mão e três modelos de recuperação: booleano, TF-IDF e BM25. Os três foram comparados sobre as mesmas 20 consultas, com julgamento manual e as métricas Precision, Recall, F1 e nDCG.
